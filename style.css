@@ -1,0 +1,621 @@
+/* =========================================
+   DEPARTAMENTO HSE - ZONA SUL
+   STYLE.CSS
+========================================= */
+
+
+/* RESET */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    color: #17221b;
+    background: #ffffff;
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+
+/* =========================================
+   CORES
+========================================= */
+
+:root {
+    --verde: #087443;
+    --verde-escuro: #04532f;
+    --verde-claro: #eaf7ef;
+
+    --azul: #123b56;
+    --azul-escuro: #08283b;
+
+    --branco: #ffffff;
+    --cinza: #f5f7f6;
+    --texto: #17221b;
+    --texto-claro: #65726b;
+
+    --sombra: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+
+/* =========================================
+   CONTAINER
+========================================= */
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+
+/* =========================================
+   HEADER
+========================================= */
+
+.header {
+    width: 100%;
+    background: var(--branco);
+    border-bottom: 1px solid #e8ece9;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.header .container {
+    min-height: 80px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+
+/* LOGO */
+
+.logo {
+    font-size: 25px;
+    font-weight: 800;
+    color: var(--verde);
+    letter-spacing: -1px;
+}
+
+.logo span {
+    color: var(--azul);
+    font-weight: 500;
+}
+
+
+/* MENU */
+
+.nav {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.nav a {
+    font-size: 15px;
+    font-weight: 600;
+    color: var(--texto);
+    transition: 0.3s;
+}
+
+.nav a:hover {
+    color: var(--verde);
+}
+
+
+/* =========================================
+   BOTÕES
+========================================= */
+
+.btn-primary,
+.btn-secondary,
+.btn-whatsapp {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 13px 22px;
+
+    border-radius: 6px;
+
+    font-weight: 700;
+    font-size: 14px;
+
+    transition: 0.3s;
+}
+
+.btn-primary {
+    background: var(--verde);
+    color: var(--branco);
+}
+
+.btn-primary:hover {
+    background: var(--verde-escuro);
+    transform: translateY(-2px);
+}
+
+.btn-secondary {
+    border: 2px solid var(--branco);
+    color: var(--branco);
+}
+
+.btn-secondary:hover {
+    background: var(--branco);
+    color: var(--verde);
+}
+
+.btn-whatsapp {
+    background: var(--verde);
+    color: var(--branco);
+}
+
+.btn-whatsapp:hover {
+    background: var(--verde-escuro);
+    transform: translateY(-2px);
+}
+
+
+/* =========================================
+   HERO
+========================================= */
+
+.hero {
+    min-height: 680px;
+
+    display: flex;
+    align-items: center;
+
+    position: relative;
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(4, 30, 20, 0.92),
+            rgba(4, 30, 20, 0.65),
+            rgba(4, 30, 20, 0.30)
+        ),
+        url("NEW TECK EMERGENCIA.png");
+
+    background-size: cover;
+    background-position: center;
+}
+
+.hero-content {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+
+    color: var(--branco);
+}
+
+.hero-subtitle {
+    color: #72d69c;
+    font-size: 14px;
+    font-weight: 800;
+
+    letter-spacing: 2px;
+
+    margin-bottom: 15px;
+}
+
+.hero h1 {
+    max-width: 750px;
+
+    font-size: clamp(42px, 6vw, 72px);
+    line-height: 1.05;
+
+    margin-bottom: 25px;
+}
+
+.hero h1 span {
+    color: #66d596;
+}
+
+.hero-content > p:not(.hero-subtitle) {
+    max-width: 650px;
+
+    color: #e5eee9;
+
+    font-size: 18px;
+
+    margin-bottom: 35px;
+}
+
+.hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+
+/* =========================================
+   SECTION TITLE
+========================================= */
+
+.section-title {
+    margin-bottom: 50px;
+}
+
+.section-title p {
+    color: var(--verde);
+
+    font-size: 13px;
+    font-weight: 800;
+
+    letter-spacing: 2px;
+
+    margin-bottom: 8px;
+}
+
+.section-title h2 {
+    font-size: 40px;
+    line-height: 1.15;
+}
+
+.section-title h2 span {
+    color: var(--verde);
+}
+
+
+/* =========================================
+   ABOUT
+========================================= */
+
+.about {
+    padding: 100px 0;
+    background: var(--branco);
+}
+
+.about-content {
+    max-width: 800px;
+}
+
+.about-content h3 {
+    color: var(--azul);
+
+    font-size: 28px;
+
+    margin-bottom: 20px;
+}
+
+.about-content p {
+    color: var(--texto-claro);
+
+    margin-bottom: 15px;
+
+    font-size: 17px;
+}
+
+.read-more {
+    display: inline-block;
+
+    margin-top: 15px;
+
+    color: var(--verde);
+
+    font-weight: 800;
+}
+
+.read-more:hover {
+    color: var(--verde-escuro);
+}
+
+
+/* =========================================
+   COURSES
+========================================= */
+
+.courses {
+    padding: 100px 0;
+
+    background: var(--cinza);
+}
+
+.courses-grid {
+    display: grid;
+
+    grid-template-columns: repeat(4, 1fr);
+
+    gap: 25px;
+}
+
+.course-card {
+    background: var(--branco);
+
+    padding: 30px;
+
+    border-radius: 10px;
+
+    box-shadow: var(--sombra);
+
+    transition: 0.3s;
+}
+
+.course-card:hover {
+    transform: translateY(-8px);
+}
+
+.course-icon {
+    width: 60px;
+    height: 60px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: var(--verde-claro);
+
+    border-radius: 10px;
+
+    font-size: 28px;
+
+    margin-bottom: 25px;
+}
+
+.course-card h3 {
+    color: var(--azul);
+
+    font-size: 20px;
+
+    margin-bottom: 12px;
+}
+
+.course-card p {
+    color: var(--texto-claro);
+
+    font-size: 15px;
+
+    margin-bottom: 20px;
+}
+
+.course-card a {
+    color: var(--verde);
+
+    font-size: 14px;
+
+    font-weight: 800;
+}
+
+
+/* =========================================
+   CTA
+========================================= */
+
+.cta {
+    padding: 80px 0;
+
+    text-align: center;
+
+    background:
+        linear-gradient(
+            135deg,
+            var(--verde-escuro),
+            var(--azul-escuro)
+        );
+
+    color: var(--branco);
+}
+
+.cta h2 {
+    max-width: 750px;
+
+    margin: 0 auto 15px;
+
+    font-size: 38px;
+}
+
+.cta p {
+    margin-bottom: 30px;
+
+    color: #dceae3;
+}
+
+.cta .btn-whatsapp {
+    background: var(--branco);
+    color: var(--verde);
+}
+
+.cta .btn-whatsapp:hover {
+    background: #e9f5ee;
+}
+
+
+/* =========================================
+   FOOTER
+========================================= */
+
+.footer {
+    background: #071d16;
+
+    color: var(--branco);
+
+    padding-top: 60px;
+}
+
+.footer .container {
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    gap: 50px;
+
+    padding-bottom: 50px;
+}
+
+.footer h3 {
+    color: #6dd89c;
+
+    font-size: 24px;
+
+    margin-bottom: 10px;
+}
+
+.footer h4 {
+    margin-bottom: 15px;
+}
+
+.footer p {
+    color: #b8c8c0;
+
+    font-size: 14px;
+}
+
+.copyright {
+    padding: 20px;
+
+    text-align: center;
+
+    border-top: 1px solid rgba(255,255,255,0.1);
+}
+
+
+/* =========================================
+   WHATSAPP FLUTUANTE
+========================================= */
+
+.whatsapp-floating {
+    position: fixed;
+
+    right: 25px;
+    bottom: 25px;
+
+    z-index: 2000;
+
+    background: #25D366;
+    color: #ffffff;
+
+    padding: 15px 20px;
+
+    border-radius: 50px;
+
+    font-size: 14px;
+    font-weight: 800;
+
+    box-shadow: 0 8px 25px rgba(0,0,0,0.20);
+
+    transition: 0.3s;
+}
+
+.whatsapp-floating:hover {
+    transform: translateY(-4px) scale(1.03);
+}
+
+
+/* =========================================
+   RESPONSIVIDADE
+========================================= */
+
+@media (max-width: 1000px) {
+
+    .courses-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .nav {
+        gap: 18px;
+    }
+
+}
+
+
+@media (max-width: 750px) {
+
+    .header .container {
+        min-height: 70px;
+    }
+
+    .nav {
+        display: none;
+    }
+
+    .header .btn-whatsapp {
+        padding: 10px 15px;
+    }
+
+    .hero {
+        min-height: 600px;
+    }
+
+    .hero h1 {
+        font-size: 45px;
+    }
+
+    .hero-content > p:not(.hero-subtitle) {
+        font-size: 16px;
+    }
+
+    .courses-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .footer .container {
+        grid-template-columns: 1fr;
+    }
+
+    .section-title h2 {
+        font-size: 32px;
+    }
+
+}
+
+
+@media (max-width: 500px) {
+
+    .container {
+        width: 92%;
+    }
+
+    .logo {
+        font-size: 21px;
+    }
+
+    .header .btn-whatsapp {
+        font-size: 12px;
+    }
+
+    .hero {
+        min-height: 570px;
+    }
+
+    .hero h1 {
+        font-size: 39px;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .cta h2 {
+        font-size: 29px;
+    }
+
+    .whatsapp-floating {
+        right: 15px;
+        bottom: 15px;
+
+        padding: 13px 17px;
+    }
+
+}
